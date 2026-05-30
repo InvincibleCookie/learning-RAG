@@ -1,0 +1,11 @@
+chromadb
+langchain-chroma
+langchain-core
+langchain-gigachat
+numpy
+openai
+pandas
+python-dotenv
+scikit-learn
+streamlit
+tqdm

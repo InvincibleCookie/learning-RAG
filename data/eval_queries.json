@@ -1,0 +1,1117 @@
+[
+  {
+    "query_id": "q001",
+    "query": "Нужны текстовые материалы из интернета по теме RAG. Основной навык — работа с эмбеддингами.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 31,
+    "sample_relevant_ids": [
+      "content_00096",
+      "content_00266",
+      "content_00368",
+      "content_00439",
+      "content_00504",
+      "content_00506",
+      "content_00512",
+      "content_00525",
+      "content_00546",
+      "content_00552",
+      "content_00599",
+      "content_00600",
+      "content_00725",
+      "content_00727",
+      "content_00777",
+      "content_00920",
+      "content_01056",
+      "content_01063",
+      "content_01091",
+      "content_01117"
+    ]
+  },
+  {
+    "query_id": "q002",
+    "query": "Подбери текстовые материалы по направлению искусственный интеллект и нейросети. Желательно не дольше часа, с рейтингом не ниже 4. Важно развить навык работа с эмбеддингами.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "duration_max_rank": 1,
+      "rating_min": 4.0
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 10,
+    "sample_relevant_ids": [
+      "content_00504",
+      "content_00600",
+      "content_00725",
+      "content_00727",
+      "content_00846",
+      "content_00920",
+      "content_00965",
+      "content_01063",
+      "content_01117",
+      "content_01408"
+    ]
+  },
+  {
+    "query_id": "q003",
+    "query": "Найди статья в формате текст по направлению искусственный интеллект и нейросети. Материал должен быть связан с навыком работа с эмбеддингами.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами"
+      ],
+      "content_types": [
+        "статья"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "type_format",
+    "total_relevant_in_dataset": 13,
+    "sample_relevant_ids": [
+      "content_00599",
+      "content_00600",
+      "content_00725",
+      "content_00727",
+      "content_00777",
+      "content_00846",
+      "content_00965",
+      "content_01051",
+      "content_01063",
+      "content_01117",
+      "content_01317",
+      "content_01406",
+      "content_01408"
+    ]
+  },
+  {
+    "query_id": "q004",
+    "query": "Подбери материалы для развития навыков: работа с эмбеддингами, понимание машинного обучения. Предпочтительный формат — текст, направление — искусственный интеллект и нейросети.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами",
+        "понимание машинного обучения"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 71,
+    "sample_relevant_ids": [
+      "content_00002",
+      "content_00022",
+      "content_00024",
+      "content_00041",
+      "content_00096",
+      "content_00106",
+      "content_00213",
+      "content_00266",
+      "content_00283",
+      "content_00343",
+      "content_00366",
+      "content_00368",
+      "content_00384",
+      "content_00439",
+      "content_00472",
+      "content_00504",
+      "content_00506",
+      "content_00512",
+      "content_00525",
+      "content_00527"
+    ]
+  },
+  {
+    "query_id": "q005",
+    "query": "Посоветуй материалы по теме RAG, чтобы прокачать навык работа с эмбеддингами.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами"
+      ]
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 53,
+    "sample_relevant_ids": [
+      "content_00096",
+      "content_00106",
+      "content_00154",
+      "content_00248",
+      "content_00261",
+      "content_00266",
+      "content_00325",
+      "content_00368",
+      "content_00439",
+      "content_00472",
+      "content_00504",
+      "content_00506",
+      "content_00512",
+      "content_00525",
+      "content_00546",
+      "content_00548",
+      "content_00552",
+      "content_00581",
+      "content_00599",
+      "content_00600"
+    ]
+  },
+  {
+    "query_id": "q006",
+    "query": "Посоветуй статья по направлению искусственный интеллект и нейросети, формат текст, источник — интернет. Нужно не дольше часа, рейтинг не ниже 4. Цель — прокачать работа с эмбеддингами.",
+    "expected": {
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "skills": [
+        "работа с эмбеддингами"
+      ],
+      "content_types": [
+        "статья"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "duration_max_rank": 1,
+      "rating_min": 4.0
+    },
+    "seed_content_id": "content_01117",
+    "seed_title": "Машинное обучение для руководителей команд: эмбеддинги и RAG",
+    "eval_mode": "constraint_heavy",
+    "total_relevant_in_dataset": 6,
+    "sample_relevant_ids": [
+      "content_00600",
+      "content_00725",
+      "content_00727",
+      "content_01063",
+      "content_01117",
+      "content_01408"
+    ]
+  },
+  {
+    "query_id": "q007",
+    "query": "Подбери материалы для развития навыков: понимание профессиональной лексики, деловая переписка на английском. Предпочтительный формат — текст, направление — английский и иностранные языки.",
+    "expected": {
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "skills": [
+        "понимание профессиональной лексики",
+        "деловая переписка на английском"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01369",
+    "seed_title": "Профессиональная лексика английского языка для начинающих",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 34,
+    "sample_relevant_ids": [
+      "content_00001",
+      "content_00013",
+      "content_00076",
+      "content_00098",
+      "content_00099",
+      "content_00103",
+      "content_00118",
+      "content_00167",
+      "content_00186",
+      "content_00249",
+      "content_00258",
+      "content_00309",
+      "content_00338",
+      "content_00342",
+      "content_00413",
+      "content_00531",
+      "content_00584",
+      "content_00646",
+      "content_00674",
+      "content_00713"
+    ]
+  },
+  {
+    "query_id": "q008",
+    "query": "Нужны текстовые материалы из внутренних ресурсов по теме языки. Основной навык — понимание профессиональной лексики.",
+    "expected": {
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "skills": [
+        "понимание профессиональной лексики"
+      ],
+      "sources": [
+        "внутренний ресурс"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01369",
+    "seed_title": "Профессиональная лексика английского языка для начинающих",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 15,
+    "sample_relevant_ids": [
+      "content_00001",
+      "content_00076",
+      "content_00099",
+      "content_00186",
+      "content_00338",
+      "content_00646",
+      "content_00674",
+      "content_00713",
+      "content_00855",
+      "content_00951",
+      "content_01129",
+      "content_01233",
+      "content_01266",
+      "content_01369",
+      "content_01421"
+    ]
+  },
+  {
+    "query_id": "q009",
+    "query": "Найди курс в формате текст по направлению английский и иностранные языки. Материал должен быть связан с навыком понимание профессиональной лексики.",
+    "expected": {
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "skills": [
+        "понимание профессиональной лексики"
+      ],
+      "content_types": [
+        "курс"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_01369",
+    "seed_title": "Профессиональная лексика английского языка для начинающих",
+    "eval_mode": "type_format",
+    "total_relevant_in_dataset": 7,
+    "sample_relevant_ids": [
+      "content_00099",
+      "content_00338",
+      "content_00413",
+      "content_00780",
+      "content_00855",
+      "content_00943",
+      "content_01369"
+    ]
+  },
+  {
+    "query_id": "q010",
+    "query": "Посоветуй материалы по теме языки, чтобы прокачать навык понимание профессиональной лексики.",
+    "expected": {
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "skills": [
+        "понимание профессиональной лексики"
+      ]
+    },
+    "seed_content_id": "content_01369",
+    "seed_title": "Профессиональная лексика английского языка для начинающих",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 35,
+    "sample_relevant_ids": [
+      "content_00001",
+      "content_00013",
+      "content_00076",
+      "content_00099",
+      "content_00167",
+      "content_00186",
+      "content_00196",
+      "content_00197",
+      "content_00249",
+      "content_00258",
+      "content_00309",
+      "content_00338",
+      "content_00386",
+      "content_00413",
+      "content_00531",
+      "content_00646",
+      "content_00674",
+      "content_00713",
+      "content_00780",
+      "content_00825"
+    ]
+  },
+  {
+    "query_id": "q011",
+    "query": "Подбери текстовые материалы по направлению английский и иностранные языки. Желательно не дольше пары часов, с рейтингом не ниже 4. Важно развить навык понимание профессиональной лексики.",
+    "expected": {
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "skills": [
+        "понимание профессиональной лексики"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "duration_max_rank": 2,
+      "rating_min": 4.0
+    },
+    "seed_content_id": "content_01369",
+    "seed_title": "Профессиональная лексика английского языка для начинающих",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 16,
+    "sample_relevant_ids": [
+      "content_00001",
+      "content_00013",
+      "content_00167",
+      "content_00186",
+      "content_00309",
+      "content_00531",
+      "content_00646",
+      "content_00713",
+      "content_00855",
+      "content_00951",
+      "content_01129",
+      "content_01139",
+      "content_01233",
+      "content_01369",
+      "content_01421",
+      "content_01499"
+    ]
+  },
+  {
+    "query_id": "q012",
+    "query": "Посоветуй материалы по теме собеседование, чтобы прокачать навык анализ рынка труда.",
+    "expected": {
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "skills": [
+        "анализ рынка труда"
+      ]
+    },
+    "seed_content_id": "content_00423",
+    "seed_title": "Карьерный трек аналитика: резюме и собеседование",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 41,
+    "sample_relevant_ids": [
+      "content_00020",
+      "content_00021",
+      "content_00032",
+      "content_00044",
+      "content_00049",
+      "content_00056",
+      "content_00183",
+      "content_00200",
+      "content_00282",
+      "content_00323",
+      "content_00373",
+      "content_00423",
+      "content_00453",
+      "content_00562",
+      "content_00569",
+      "content_00604",
+      "content_00617",
+      "content_00619",
+      "content_00666",
+      "content_00701"
+    ]
+  },
+  {
+    "query_id": "q013",
+    "query": "Нужны текстовые материалы из интернета по теме собеседование. Основной навык — анализ рынка труда.",
+    "expected": {
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "skills": [
+        "анализ рынка труда"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00423",
+    "seed_title": "Карьерный трек аналитика: резюме и собеседование",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 10,
+    "sample_relevant_ids": [
+      "content_00020",
+      "content_00044",
+      "content_00423",
+      "content_00569",
+      "content_00785",
+      "content_00878",
+      "content_00950",
+      "content_01020",
+      "content_01125",
+      "content_01232"
+    ]
+  },
+  {
+    "query_id": "q014",
+    "query": "Найди книга в формате текст по направлению карьера и новые профессии. Материал должен быть связан с навыком анализ рынка труда.",
+    "expected": {
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "skills": [
+        "анализ рынка труда"
+      ],
+      "content_types": [
+        "книга"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00423",
+    "seed_title": "Карьерный трек аналитика: резюме и собеседование",
+    "eval_mode": "type_format",
+    "total_relevant_in_dataset": 6,
+    "sample_relevant_ids": [
+      "content_00423",
+      "content_00453",
+      "content_00569",
+      "content_00785",
+      "content_01125",
+      "content_01168"
+    ]
+  },
+  {
+    "query_id": "q015",
+    "query": "Подбери материалы для развития навыков: анализ рынка труда, самопрезентация. Предпочтительный формат — текст, направление — карьера и новые профессии.",
+    "expected": {
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "skills": [
+        "анализ рынка труда",
+        "самопрезентация"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00423",
+    "seed_title": "Карьерный трек аналитика: резюме и собеседование",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 42,
+    "sample_relevant_ids": [
+      "content_00020",
+      "content_00021",
+      "content_00044",
+      "content_00049",
+      "content_00056",
+      "content_00200",
+      "content_00257",
+      "content_00279",
+      "content_00373",
+      "content_00392",
+      "content_00400",
+      "content_00423",
+      "content_00453",
+      "content_00562",
+      "content_00569",
+      "content_00604",
+      "content_00617",
+      "content_00619",
+      "content_00666",
+      "content_00701"
+    ]
+  },
+  {
+    "query_id": "q016",
+    "query": "Подбери текстовые материалы по направлению карьера и новые профессии. Желательно не дольше пары часов. Важно развить навык анализ рынка труда.",
+    "expected": {
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "skills": [
+        "анализ рынка труда"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "duration_max_rank": 2
+    },
+    "seed_content_id": "content_00423",
+    "seed_title": "Карьерный трек аналитика: резюме и собеседование",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 17,
+    "sample_relevant_ids": [
+      "content_00020",
+      "content_00021",
+      "content_00049",
+      "content_00056",
+      "content_00373",
+      "content_00423",
+      "content_00604",
+      "content_00666",
+      "content_00706",
+      "content_00707",
+      "content_00809",
+      "content_00860",
+      "content_00878",
+      "content_00938",
+      "content_00950",
+      "content_01020",
+      "content_01200"
+    ]
+  },
+  {
+    "query_id": "q017",
+    "query": "Нужны материалы, которые можно послушать из интернета по теме сегментация. Основной навык — сегментация аудитории.",
+    "expected": {
+      "categories": [
+        "маркетинг"
+      ],
+      "skills": [
+        "сегментация аудитории"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "formats": [
+        "аудио"
+      ]
+    },
+    "seed_content_id": "content_00414",
+    "seed_title": "Сегментация аудитории в бренд-маркетинге",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 8,
+    "sample_relevant_ids": [
+      "content_00026",
+      "content_00262",
+      "content_00268",
+      "content_00302",
+      "content_00414",
+      "content_01034",
+      "content_01086",
+      "content_01344"
+    ]
+  },
+  {
+    "query_id": "q018",
+    "query": "Подбери материалы для развития навыков: сегментация аудитории, управление лидами. Предпочтительный формат — аудио, направление — маркетинг.",
+    "expected": {
+      "categories": [
+        "маркетинг"
+      ],
+      "skills": [
+        "сегментация аудитории",
+        "управление лидами"
+      ],
+      "formats": [
+        "аудио"
+      ]
+    },
+    "seed_content_id": "content_00414",
+    "seed_title": "Сегментация аудитории в бренд-маркетинге",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 16,
+    "sample_relevant_ids": [
+      "content_00026",
+      "content_00040",
+      "content_00149",
+      "content_00262",
+      "content_00268",
+      "content_00302",
+      "content_00305",
+      "content_00414",
+      "content_00634",
+      "content_00637",
+      "content_00702",
+      "content_00934",
+      "content_01034",
+      "content_01086",
+      "content_01344",
+      "content_01405"
+    ]
+  },
+  {
+    "query_id": "q019",
+    "query": "Подбери материалы, которые можно послушать по направлению маркетинг. Желательно не дольше пары часов, с рейтингом не ниже 4. Важно развить навык сегментация аудитории.",
+    "expected": {
+      "categories": [
+        "маркетинг"
+      ],
+      "skills": [
+        "сегментация аудитории"
+      ],
+      "formats": [
+        "аудио"
+      ],
+      "duration_max_rank": 2,
+      "rating_min": 4.0
+    },
+    "seed_content_id": "content_00414",
+    "seed_title": "Сегментация аудитории в бренд-маркетинге",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 5,
+    "sample_relevant_ids": [
+      "content_00026",
+      "content_00149",
+      "content_00702",
+      "content_01086",
+      "content_01405"
+    ]
+  },
+  {
+    "query_id": "q020",
+    "query": "Посоветуй материалы по теме сегментация, чтобы прокачать навык сегментация аудитории.",
+    "expected": {
+      "categories": [
+        "маркетинг"
+      ],
+      "skills": [
+        "сегментация аудитории"
+      ]
+    },
+    "seed_content_id": "content_00414",
+    "seed_title": "Сегментация аудитории в бренд-маркетинге",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 51,
+    "sample_relevant_ids": [
+      "content_00026",
+      "content_00040",
+      "content_00061",
+      "content_00063",
+      "content_00067",
+      "content_00078",
+      "content_00149",
+      "content_00168",
+      "content_00206",
+      "content_00225",
+      "content_00246",
+      "content_00260",
+      "content_00262",
+      "content_00263",
+      "content_00268",
+      "content_00273",
+      "content_00276",
+      "content_00302",
+      "content_00313",
+      "content_00341"
+    ]
+  },
+  {
+    "query_id": "q021",
+    "query": "Найди курс в формате текст по направлению технологии и инновации. Материал должен быть связан с навыком основы робототехники.",
+    "expected": {
+      "categories": [
+        "технологии и инновации"
+      ],
+      "skills": [
+        "основы робототехники"
+      ],
+      "content_types": [
+        "курс"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00452",
+    "seed_title": "Микроконтроллеры в основах робототехники",
+    "eval_mode": "type_format",
+    "total_relevant_in_dataset": 10,
+    "sample_relevant_ids": [
+      "content_00148",
+      "content_00421",
+      "content_00437",
+      "content_00452",
+      "content_00761",
+      "content_01165",
+      "content_01273",
+      "content_01337",
+      "content_01464",
+      "content_01496"
+    ]
+  },
+  {
+    "query_id": "q022",
+    "query": "Подбери материалы для развития навыков: основы робототехники, понимание блокчейн-решений. Предпочтительный формат — текст, направление — технологии и инновации.",
+    "expected": {
+      "categories": [
+        "технологии и инновации"
+      ],
+      "skills": [
+        "основы робототехники",
+        "понимание блокчейн-решений"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00452",
+    "seed_title": "Микроконтроллеры в основах робототехники",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 43,
+    "sample_relevant_ids": [
+      "content_00018",
+      "content_00141",
+      "content_00148",
+      "content_00265",
+      "content_00277",
+      "content_00290",
+      "content_00329",
+      "content_00371",
+      "content_00375",
+      "content_00378",
+      "content_00421",
+      "content_00437",
+      "content_00452",
+      "content_00488",
+      "content_00536",
+      "content_00550",
+      "content_00551",
+      "content_00603",
+      "content_00626",
+      "content_00697"
+    ]
+  },
+  {
+    "query_id": "q023",
+    "query": "Нужны текстовые материалы из интернета по теме микроконтроллеры. Основной навык — основы робототехники.",
+    "expected": {
+      "categories": [
+        "технологии и инновации"
+      ],
+      "skills": [
+        "основы робототехники"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00452",
+    "seed_title": "Микроконтроллеры в основах робототехники",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 29,
+    "sample_relevant_ids": [
+      "content_00018",
+      "content_00141",
+      "content_00148",
+      "content_00277",
+      "content_00378",
+      "content_00421",
+      "content_00437",
+      "content_00452",
+      "content_00488",
+      "content_00536",
+      "content_00550",
+      "content_00603",
+      "content_00626",
+      "content_00708",
+      "content_00761",
+      "content_00958",
+      "content_01019",
+      "content_01041",
+      "content_01160",
+      "content_01172"
+    ]
+  },
+  {
+    "query_id": "q024",
+    "query": "Посоветуй материалы по теме микроконтроллеры, чтобы прокачать навык основы робототехники.",
+    "expected": {
+      "categories": [
+        "технологии и инновации"
+      ],
+      "skills": [
+        "основы робототехники"
+      ]
+    },
+    "seed_content_id": "content_00452",
+    "seed_title": "Микроконтроллеры в основах робототехники",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 41,
+    "sample_relevant_ids": [
+      "content_00011",
+      "content_00018",
+      "content_00036",
+      "content_00141",
+      "content_00148",
+      "content_00265",
+      "content_00277",
+      "content_00290",
+      "content_00378",
+      "content_00421",
+      "content_00437",
+      "content_00452",
+      "content_00488",
+      "content_00503",
+      "content_00536",
+      "content_00550",
+      "content_00603",
+      "content_00626",
+      "content_00708",
+      "content_00761"
+    ]
+  },
+  {
+    "query_id": "q025",
+    "query": "Подбери текстовые материалы по направлению технологии и инновации. Желательно не дольше пары часов, с рейтингом не ниже 4. Важно развить навык основы робототехники.",
+    "expected": {
+      "categories": [
+        "технологии и инновации"
+      ],
+      "skills": [
+        "основы робототехники"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "duration_max_rank": 2,
+      "rating_min": 4.0
+    },
+    "seed_content_id": "content_00452",
+    "seed_title": "Микроконтроллеры в основах робототехники",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 8,
+    "sample_relevant_ids": [
+      "content_00265",
+      "content_00277",
+      "content_00437",
+      "content_00603",
+      "content_00958",
+      "content_01172",
+      "content_01360",
+      "content_01422"
+    ]
+  },
+  {
+    "query_id": "q026",
+    "query": "Подбери материалы для развития навыков: монтажная логика, работа со звуком. Предпочтительный формат — текст, направление — кино, музыка и творческие профессии.",
+    "expected": {
+      "categories": [
+        "кино, музыка и творческие профессии"
+      ],
+      "skills": [
+        "монтажная логика",
+        "работа со звуком"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00862",
+    "seed_title": "Монтажная логика в работе со звуком",
+    "eval_mode": "multi_skill",
+    "total_relevant_in_dataset": 31,
+    "sample_relevant_ids": [
+      "content_00028",
+      "content_00039",
+      "content_00043",
+      "content_00128",
+      "content_00271",
+      "content_00272",
+      "content_00318",
+      "content_00345",
+      "content_00398",
+      "content_00497",
+      "content_00508",
+      "content_00822",
+      "content_00841",
+      "content_00842",
+      "content_00854",
+      "content_00862",
+      "content_00883",
+      "content_00884",
+      "content_00956",
+      "content_00970"
+    ]
+  },
+  {
+    "query_id": "q027",
+    "query": "Найди книга в формате текст по направлению кино, музыка и творческие профессии. Материал должен быть связан с навыком монтажная логика.",
+    "expected": {
+      "categories": [
+        "кино, музыка и творческие профессии"
+      ],
+      "skills": [
+        "монтажная логика"
+      ],
+      "content_types": [
+        "книга"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00862",
+    "seed_title": "Монтажная логика в работе со звуком",
+    "eval_mode": "type_format",
+    "total_relevant_in_dataset": 6,
+    "sample_relevant_ids": [
+      "content_00128",
+      "content_00345",
+      "content_00822",
+      "content_00862",
+      "content_01105",
+      "content_01361"
+    ]
+  },
+  {
+    "query_id": "q028",
+    "query": "Нужны текстовые материалы из интернета по теме монтаж. Основной навык — монтажная логика.",
+    "expected": {
+      "categories": [
+        "кино, музыка и творческие профессии"
+      ],
+      "skills": [
+        "монтажная логика"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "formats": [
+        "текст"
+      ]
+    },
+    "seed_content_id": "content_00862",
+    "seed_title": "Монтажная логика в работе со звуком",
+    "eval_mode": "source_constraint",
+    "total_relevant_in_dataset": 21,
+    "sample_relevant_ids": [
+      "content_00043",
+      "content_00128",
+      "content_00272",
+      "content_00318",
+      "content_00345",
+      "content_00822",
+      "content_00841",
+      "content_00842",
+      "content_00854",
+      "content_00862",
+      "content_00883",
+      "content_00956",
+      "content_00970",
+      "content_01022",
+      "content_01058",
+      "content_01092",
+      "content_01105",
+      "content_01240",
+      "content_01248",
+      "content_01272"
+    ]
+  },
+  {
+    "query_id": "q029",
+    "query": "Посоветуй материалы по теме монтаж, чтобы прокачать навык монтажная логика.",
+    "expected": {
+      "categories": [
+        "кино, музыка и творческие профессии"
+      ],
+      "skills": [
+        "монтажная логика"
+      ]
+    },
+    "seed_content_id": "content_00862",
+    "seed_title": "Монтажная логика в работе со звуком",
+    "eval_mode": "soft_semantic",
+    "total_relevant_in_dataset": 39,
+    "sample_relevant_ids": [
+      "content_00028",
+      "content_00039",
+      "content_00043",
+      "content_00128",
+      "content_00131",
+      "content_00219",
+      "content_00271",
+      "content_00272",
+      "content_00318",
+      "content_00345",
+      "content_00398",
+      "content_00497",
+      "content_00508",
+      "content_00593",
+      "content_00817",
+      "content_00822",
+      "content_00837",
+      "content_00841",
+      "content_00842",
+      "content_00854"
+    ]
+  },
+  {
+    "query_id": "q030",
+    "query": "Подбери текстовые материалы по направлению кино, музыка и творческие профессии. Желательно не дольше пары часов. Важно развить навык монтажная логика.",
+    "expected": {
+      "categories": [
+        "кино, музыка и творческие профессии"
+      ],
+      "skills": [
+        "монтажная логика"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "duration_max_rank": 2
+    },
+    "seed_content_id": "content_00862",
+    "seed_title": "Монтажная логика в работе со звуком",
+    "eval_mode": "format_duration_rating",
+    "total_relevant_in_dataset": 13,
+    "sample_relevant_ids": [
+      "content_00028",
+      "content_00039",
+      "content_00043",
+      "content_00318",
+      "content_00398",
+      "content_00497",
+      "content_00508",
+      "content_00842",
+      "content_00854",
+      "content_00883",
+      "content_00956",
+      "content_01240",
+      "content_01248"
+    ]
+  }
+]

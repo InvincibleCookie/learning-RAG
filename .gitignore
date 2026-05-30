@@ -1,0 +1,121 @@
+# Python bytecode / native extensions
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.pytype/
+.dmypy.json
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Python packaging / build artifacts
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments and local package stores
+.venv/
+venv/
+env/
+ENV/
+__pypackages__/
+
+# Jupyter / notebooks runtime files
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+
+.env
+.env.*
+!.env.example
+.envrc
+*.local
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# IDE / OS files
+
+.vscode/
+.idea/
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+desktop.ini
+
+# Logs and runtime scratch files
+logs/
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Chroma / vector databases / local indexes
+chroma_db/
+chroma_langchain_db/
+chroma*/
+*.sqlite3
+*.sqlite
+*.db
+*.duckdb
+
+# Generated caches
+.cache/
+data/cache/
+data/generated_card_texts_cache.jsonl
+data/generated_descriptions_cache.jsonl
+data/*cache*.json
+data/*cache*.jsonl
+
+# Evaluation outputs and local reports
+data/eval_results*.json
+data/*_eval_results*.json
+data/generation_report.json
+data/content_catalog_schema.json
+reports/
+
+# Optional: large local datasets or exports
+# synthetic_content.csv/json and skills_reference.csv are deliverables in this repo,
+# so they are intentionally NOT ignored by default.
+# Uncomment these only if the final submission regenerates data instead of storing it.
+# data/synthetic_content.csv
+# data/synthetic_content.json
+# data/skills_reference.csv
+
+# Local scratch / exported artifacts
+sandbox/
+tmp/
+temp/
+outputs/
+exports/
+artifacts/
+
+# Old versioned experiments, if copied into src accidentally
+
+src/**v[0-9]**.py
+src/*_old.py
+src/*_backup.py

@@ -1,0 +1,775 @@
+[
+  {
+    "query_id": "q_manual_001",
+    "query": "Посоветуй, пожалуйста, текстовые материалы по BI-аналитике и построению дашбордов. Хочу разобраться, как работать с метриками, SQL и аналитической отчётностью, а также лучше интерпретировать данные для проверки гипотез. Лучше не слишком длинные материалы — до 3 часов, с рейтингом не ниже 4.2. Подойдут статьи, гайды или короткий курс из внутренних ресурсов или проверенных интернет-источников.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "анализ данных и BI"
+      ],
+      "content_types": [],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": 4.2,
+      "skills": [
+        "построение дашбордов",
+        "работа с SQL",
+        "подготовка аналитических отчётов",
+        "интерпретация метрик",
+        "проверка гипотез"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 20,
+    "sample_relevant_ids": [
+      "content_00221",
+      "content_00826",
+      "content_00966",
+      "content_00987",
+      "content_01495",
+      "content_01275",
+      "content_00315",
+      "content_00630",
+      "content_01229",
+      "content_00303",
+      "content_01075",
+      "content_00738",
+      "content_00516",
+      "content_00681",
+      "content_00202",
+      "content_00236",
+      "content_00339",
+      "content_00082",
+      "content_01097",
+      "content_00819"
+    ]
+  },
+  {
+    "query_id": "q_manual_002",
+    "query": "Посоветуй, пожалуйста, короткие текстовые материалы по информационной безопасности. Хочу научиться распознавать фишинг и лучше понимать, как защищать персональные данные при работе с доступами, инцидентами и требованиями compliance. Лучше статьи или гайды до часа, с рейтингом не ниже 4. Подойдут материалы из внутренних ресурсов или проверенных интернет-источников.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "информационная безопасность"
+      ],
+      "content_types": [],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 1,
+      "rating_min": 4.0,
+      "skills": [
+        "распознавание фишинга",
+        "защита персональных данных"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 7,
+    "sample_relevant_ids": [
+      "content_00624",
+      "content_00314",
+      "content_00121",
+      "content_01500",
+      "content_00059",
+      "content_00952",
+      "content_00805"
+    ]
+  },
+  {
+    "query_id": "q_manual_003",
+    "query": "Посоветуй, пожалуйста, текстовые курсы или гайды по бизнесу и предпринимательству. Хочу разобраться, как анализировать бизнес-модель, применять сценарное планирование, работать с OKR и проводить стратегический анализ для оценки рынка, конкурентов и точек роста. Лучше материалы не длиннее 3 часов, из внутренних ресурсов или проверенных интернет-источников.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "бизнес и предпринимательство"
+      ],
+      "content_types": [],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": null,
+      "skills": [
+        "анализ бизнес-модели",
+        "сценарное планирование",
+        "работа с OKR",
+        "стратегический анализ"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 14,
+    "sample_relevant_ids": [
+      "content_00863",
+      "content_00671",
+      "content_00300",
+      "content_00798",
+      "content_00304",
+      "content_00151",
+      "content_00062",
+      "content_00363",
+      "content_00779",
+      "content_00025",
+      "content_01109",
+      "content_00675",
+      "content_00431",
+      "content_01326"
+    ]
+  },
+  {
+    "query_id": "q_manual_004",
+    "query": "Собираю короткий вводный трек для команды, которая будет запускать RAG-прототип на базе LLM. Нужны текстовые гайды, курсы или практикумы до 3 часов с рейтингом от 4.0: важно закрыть работу с LLM, основы проектирования RAG-систем и промпт-инжиниринг без глубокого погружения в математику.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "искусственный интеллект и нейросети"
+      ],
+      "content_types": [],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": 4.0,
+      "skills": [
+        "работа с LLM",
+        "проектирование RAG-систем",
+        "промпт-инжиниринг"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 10,
+    "sample_relevant_ids": [
+      "content_00041",
+      "content_00885",
+      "content_01412",
+      "content_00504",
+      "content_00920",
+      "content_00721",
+      "content_01342",
+      "content_00002",
+      "content_01339",
+      "content_01143"
+    ]
+  },
+  {
+    "query_id": "q_manual_005",
+    "query": "Хочу подобрать материалы, которые можно слушать в дороге: аудиоподкасты или плейлисты по маркетингу из интернет-источников, не длиннее 3 часов. Интересуют темы CRM, лидов, воронки, сегментации и маркетинговых метрик — без обязательного чтения текстов и конспектов.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "маркетинг"
+      ],
+      "content_types": [
+        "подкаст",
+        "плейлист"
+      ],
+      "formats": [
+        "аудио"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 7,
+    "sample_relevant_ids": [
+      "content_00637",
+      "content_00605",
+      "content_01086",
+      "content_00152",
+      "content_00026",
+      "content_00305",
+      "content_00934"
+    ]
+  },
+  {
+    "query_id": "q_manual_006",
+    "query": "Нужна широкая подборка текстовых учебных материалов для перехода в продуктовую роль. Подойдут курсы, гайды и практикумы до 8 часов, где продуктовая тематика встречается в разных областях: аналитике, маркетинге, UX, управлении, технологиях, разработке или самоорганизации команды.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [],
+      "content_types": [
+        "гайд",
+        "практикум",
+        "курс"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 3,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 85,
+    "sample_relevant_ids": [
+      "content_00168",
+      "content_00770",
+      "content_00823",
+      "content_00584",
+      "content_00615",
+      "content_01372",
+      "content_00739",
+      "content_00610",
+      "content_00475",
+      "content_00437",
+      "content_00997",
+      "content_00492",
+      "content_00987",
+      "content_01036",
+      "content_01375",
+      "content_00671",
+      "content_01378",
+      "content_01498",
+      "content_00539",
+      "content_00787"
+    ]
+  },
+  {
+    "query_id": "q_manual_007",
+    "query": "Нужен не быстрый обзор, а полноценный курс по управлению командой на 1–8 часов: делегирование, постановка целей, обратная связь, лидерство, Agile/Scrum, управление проектами и изменениями. Формат может быть текстовым или аудио, главное — рейтинг от 4 и практическая применимость для руководителя или тимлида.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "менеджмент и управление"
+      ],
+      "content_types": [
+        "курс"
+      ],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": 2,
+      "duration_max_rank": 3,
+      "rating_min": 4.0,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 13,
+    "sample_relevant_ids": [
+      "content_01216",
+      "content_00692",
+      "content_01186",
+      "content_00839",
+      "content_00299",
+      "content_01457",
+      "content_01005",
+      "content_00208",
+      "content_01335",
+      "content_00350",
+      "content_00519",
+      "content_00762",
+      "content_00405"
+    ]
+  },
+  {
+    "query_id": "q_manual_008",
+    "query": "Подбери интернет-материалы в текстовом формате для быстрой стратегической разведки по бизнесу: интересуют OKR, рынок, конкуренты и стратегия. Желательно уложиться в материалы до 3 часов, чтобы быстро собрать идеи для оценки бизнес-модели, рисков и вариантов роста.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "бизнес и предпринимательство"
+      ],
+      "content_types": [],
+      "formats": [
+        "текст"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": null,
+      "skills": [],
+      "tags": [
+        "OKR",
+        "конкуренты",
+        "стратегия",
+        "рынок"
+      ]
+    },
+    "total_matching_cards": 22,
+    "sample_relevant_ids": [
+      "content_00863",
+      "content_00142",
+      "content_00893",
+      "content_00563",
+      "content_01297",
+      "content_00304",
+      "content_00051",
+      "content_00195",
+      "content_00151",
+      "content_00062",
+      "content_01228",
+      "content_00363",
+      "content_00779",
+      "content_00025",
+      "content_01109",
+      "content_00153",
+      "content_00229",
+      "content_00349",
+      "content_01415",
+      "content_00608"
+    ]
+  },
+  {
+    "query_id": "q_manual_009",
+    "query": "Есть час на быстрый разбор геймдизайна: нужны короткие текстовые статьи или гайды по игровым механикам, прототипированию и балансу. Желательно, чтобы материалы помогали понять, как проверять идеи на раннем прототипе, в том числе в контексте Unity или game design.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "игры и геймдев"
+      ],
+      "content_types": [
+        "статья",
+        "гайд"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 1,
+      "rating_min": null,
+      "skills": [
+        "проектирование игровых механик",
+        "создание игрового прототипа",
+        "балансировка игры"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 16,
+    "sample_relevant_ids": [
+      "content_00572",
+      "content_00307",
+      "content_00699",
+      "content_00120",
+      "content_00328",
+      "content_00184",
+      "content_00108",
+      "content_00442",
+      "content_00571",
+      "content_01463",
+      "content_00239",
+      "content_00182",
+      "content_01106",
+      "content_01374",
+      "content_00750",
+      "content_00521"
+    ]
+  },
+  {
+    "query_id": "q_manual_010",
+    "query": "Хочу собрать аудиоподборку по психологии для рабочих ситуаций: стресс, сложные разговоры, эмпатичное общение и активное слушание. Подойдут подкасты или плейлисты до 3 часов, которые можно слушать без конспекта и потом применять в коммуникации с командой.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "психология"
+      ],
+      "content_types": [
+        "подкаст",
+        "плейлист"
+      ],
+      "formats": [
+        "аудио"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": null,
+      "skills": [
+        "работа со стрессом",
+        "эмпатичная коммуникация",
+        "активное слушание"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 8,
+    "sample_relevant_ids": [
+      "content_00007",
+      "content_01122",
+      "content_00575",
+      "content_00125",
+      "content_01239",
+      "content_00464",
+      "content_00661",
+      "content_00164"
+    ]
+  },
+  {
+    "query_id": "q_manual_011",
+    "query": "Нужно подтянуть business English для работы: писать деловые письма, увереннее говорить на встречах и готовить презентации на английском. Ищу текстовые статьи, гайды или курсы с рейтингом от 4, не длиннее 8 часов, с упором на практическую лексику и рабочие формулировки.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "английский и иностранные языки"
+      ],
+      "content_types": [
+        "курс",
+        "гайд",
+        "статья"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 3,
+      "rating_min": 4.0,
+      "skills": [
+        "деловая переписка на английском",
+        "разговорная практика",
+        "подготовка презентаций на английском"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 22,
+    "sample_relevant_ids": [
+      "content_01015",
+      "content_00584",
+      "content_00855",
+      "content_00230",
+      "content_00186",
+      "content_00167",
+      "content_01421",
+      "content_00780",
+      "content_00001",
+      "content_00531",
+      "content_00549",
+      "content_00309",
+      "content_00099",
+      "content_00013",
+      "content_01129",
+      "content_00342",
+      "content_00646",
+      "content_00951",
+      "content_01233",
+      "content_00338"
+    ]
+  },
+  {
+    "query_id": "q_manual_012",
+    "query": "Планирую карьерный переход и хочу собрать основательную текстовую подборку: как оценить рынок труда, выстроить карьерный трек, обновить резюме и подготовить портфолио или самопрезентацию под новую роль. Нужны курсы, гайды или материалы по профессиям длительностью от 1 часа, чтобы пройти тему последовательно, а не за один короткий чек-лист.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "карьера и новые профессии"
+      ],
+      "content_types": [
+        "профессия",
+        "курс",
+        "гайд"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": 2,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [
+        "построение карьерного трека",
+        "подготовка резюме",
+        "анализ рынка труда"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 15,
+    "sample_relevant_ids": [
+      "content_00562",
+      "content_00257",
+      "content_01159",
+      "content_00909",
+      "content_00938",
+      "content_00860",
+      "content_00619",
+      "content_00279",
+      "content_00617",
+      "content_01135",
+      "content_00470",
+      "content_00701",
+      "content_00200",
+      "content_00843",
+      "content_01232"
+    ]
+  },
+  {
+    "query_id": "q_manual_013",
+    "query": "Нужно разобраться, почему товары на маркетплейсе плохо набирают показы и продажи. Подбери интернет-материалы в текстовом формате до 3 часов: интересуют карточка товара, SEO-оптимизация, аналитика продаж и базовая связь этих вещей с рекламой, ценой и конкурентами.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "маркетплейсы и e-commerce"
+      ],
+      "content_types": [
+        "статья",
+        "гайд",
+        "курс"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [
+        "интернет"
+      ],
+      "duration_min_rank": null,
+      "duration_max_rank": 2,
+      "rating_min": null,
+      "skills": [
+        "управление карточкой товара",
+        "анализ продаж на маркетплейсах",
+        "оптимизация SEO-карточки"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 12,
+    "sample_relevant_ids": [
+      "content_01236",
+      "content_01449",
+      "content_00467",
+      "content_00187",
+      "content_01258",
+      "content_00879",
+      "content_00851",
+      "content_01446",
+      "content_01187",
+      "content_00127",
+      "content_00568",
+      "content_00639"
+    ]
+  },
+  {
+    "query_id": "q_manual_014",
+    "query": "Готовлю обзор по прикладным технологиям для команды, которая пока слабо ориентируется в IoT и робототехнике. Нужны материалы до 8 часов — статьи, гайды или курсы — где объясняются IoT-решения, микроконтроллеры, робототехника и работа с прототипами на уровне, достаточном для обсуждения инновационных проектов.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "технологии и инновации"
+      ],
+      "content_types": [
+        "гайд",
+        "курс",
+        "статья"
+      ],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 3,
+      "rating_min": null,
+      "skills": [
+        "понимание IoT-решений",
+        "основы робототехники",
+        "работа с прототипами"
+      ],
+      "tags": [
+        "IoT",
+        "робототехника",
+        "микроконтроллеры"
+      ]
+    },
+    "total_matching_cards": 30,
+    "sample_relevant_ids": [
+      "content_00375",
+      "content_01496",
+      "content_00437",
+      "content_01498",
+      "content_00452",
+      "content_01422",
+      "content_00603",
+      "content_01466",
+      "content_00329",
+      "content_01039",
+      "content_01172",
+      "content_01360",
+      "content_00277",
+      "content_00371",
+      "content_00536",
+      "content_00551",
+      "content_00265",
+      "content_01276",
+      "content_01435",
+      "content_01019"
+    ]
+  },
+  {
+    "query_id": "q_manual_015",
+    "query": "Нужно спроектировать внутренний учебный модуль для наставников и методистов: как собрать образовательную программу, подготовить методические материалы и оценивать результаты обучения. Подойдут текстовые курсы, гайды или книги из внутренних ресурсов, желательно не дольше 8 часов.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "педагогика и образование"
+      ],
+      "content_types": [
+        "курс",
+        "гайд",
+        "книга"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [
+        "внутренний ресурс"
+      ],
+      "duration_min_rank": null,
+      "duration_max_rank": 3,
+      "rating_min": null,
+      "skills": [
+        "проектирование образовательной программы",
+        "методическая разработка",
+        "оценка результатов обучения"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 6,
+    "sample_relevant_ids": [
+      "content_00107",
+      "content_00409",
+      "content_01212",
+      "content_00518",
+      "content_01425",
+      "content_00284"
+    ]
+  },
+  {
+    "query_id": "q_manual_016",
+    "query": "Нужна компактная подборка для быстрого инструктажа сотрудников по безопасности: как распознавать фишинг, бережно работать с персональными данными и не ошибаться с доступами. Ищу текстовые статьи или гайды до часа, с рейтингом от 4.0.",
+    "expected": {
+      "no_relevant": false,
+      "categories": [
+        "информационная безопасность"
+      ],
+      "content_types": [
+        "статья",
+        "гайд"
+      ],
+      "formats": [
+        "текст"
+      ],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": 1,
+      "rating_min": 4.0,
+      "skills": [
+        "распознавание фишинга",
+        "защита персональных данных",
+        "управление доступами"
+      ],
+      "tags": []
+    },
+    "total_matching_cards": 8,
+    "sample_relevant_ids": [
+      "content_00624",
+      "content_00314",
+      "content_00223",
+      "content_00121",
+      "content_01500",
+      "content_00059",
+      "content_00952",
+      "content_00805"
+    ]
+  },
+  {
+    "query_id": "q_negative_001",
+    "query": "Найди материалы по квантовой химии: молекулярные орбитали, спектроскопия, расчёт электронных конфигураций и методы Хартри — Фока.",
+    "expected": {
+      "no_relevant": true,
+      "categories": [],
+      "content_types": [],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 0,
+    "sample_relevant_ids": []
+  },
+  {
+    "query_id": "q_negative_002",
+    "query": "Подбери курс по пилотированию гражданского самолёта, авиационной навигации, работе с бортовыми системами и подготовке к экзамену пилота.",
+    "expected": {
+      "no_relevant": true,
+      "categories": [],
+      "content_types": [],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 0,
+    "sample_relevant_ids": []
+  },
+  {
+    "query_id": "q_negative_003",
+    "query": "Нужны материалы по ремонту автомобильных двигателей: диагностика инжектора, замена ГРМ, работа с коробкой передач и обслуживание подвески.",
+    "expected": {
+      "no_relevant": true,
+      "categories": [],
+      "content_types": [],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 0,
+    "sample_relevant_ids": []
+  },
+  {
+    "query_id": "q_negative_004",
+    "query": "Посоветуй материалы по агрономии: подбор удобрений, защита зерновых культур, орошение полей, почвоведение и управление урожайностью.",
+    "expected": {
+      "no_relevant": true,
+      "categories": [],
+      "content_types": [],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 0,
+    "sample_relevant_ids": []
+  },
+  {
+    "query_id": "q_negative_005",
+    "query": "Найди учебные материалы по ювелирному делу: огранка камней, пайка металлов, закрепка драгоценных камней и проектирование украшений.",
+    "expected": {
+      "no_relevant": true,
+      "categories": [],
+      "content_types": [],
+      "formats": [],
+      "sources": [],
+      "duration_min_rank": null,
+      "duration_max_rank": null,
+      "rating_min": null,
+      "skills": [],
+      "tags": []
+    },
+    "total_matching_cards": 0,
+    "sample_relevant_ids": []
+  }
+]
